@@ -1,5 +1,3 @@
-## Installation
-
 Para instalar Kohette WP Framework en tu theme solo tienes que seguir los siguientes pasos:
 
 1. Una vez descargado Kohette WP Framework, busca la carpeta **kohette-framework**, cópiala y pégala dentro del directorio de tu theme.
