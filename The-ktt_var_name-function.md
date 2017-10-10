@@ -30,6 +30,6 @@ Para tener una mejor claridad de cada variable y mas organización, me gusta añ
 
     // add the filed "mycustomvar" to a custom taxonomy named "product"
     add_term_meta ($term_id, ktt_var_name('product_mycustomvar'), $meta_value);
-    // echo $term->term_mycustomvar
+    // echo $term->book_mycustomvar
 
 De esta manera tenemos una visión mas clara del objetivo de la variable y evitamos confusiones con otras variables que compartan el mismo nombre en otros objetos.
