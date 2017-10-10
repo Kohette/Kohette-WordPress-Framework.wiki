@@ -8,6 +8,6 @@
 **Core concepts**
 * [[The ktt_var_name function]]
 
-**Kohette Action Hooks**
+**Action Hooks**
 
-**Kohette Filters**
+**Filters**
