@@ -21,3 +21,5 @@ Y después activamos el framework gracias a la función start_kohette_framework 
     * Start/Load the framework
     */
     $theme->start_kohette_framework();
+
+Ahora ya tienes Kohette WP Framework activo y puedes usar sus funciones y atajos para desarrollar el theme.
