@@ -2,13 +2,13 @@ __This is a optional step and a personal preference. You can organize your files
 
 A lo largo de los años he trabajado usando diferentes tipos de organización para los archivos de mis themes. Y, aunque aún a día de hoy sigo probando diferentes métodos, a continuación voy a tratar de explicar el que hasta ahora me parece mas organizado.
 
-La filosofía general de este método consiste básicamente en separar cada característica del theme en archivos php diferentes, nombrarlos de una manera descriptiva y agrupar estos archivos en directorios que a su vez este organizados siguiendo un orden que pueda mostrar de un vistazo que parte de la estructura del proyecto tocan.
+La filosofía general de este método consiste básicamente en separar cada característica del proyecto en archivos php diferentes, nombrarlos de una manera descriptiva y agrupar estos archivos en directorios que a su vez esten organizados siguiendo un orden que permita mostrar de un vistazo que parte de la estructura del proyecto tocan.
 
-Por ejemplo, si hemos creado una característica que habilita la navegación AJAX en todo el theme esta irá en el directorio siguiente:
+Por ejemplo, si hemos creado una característica que habilita la navegación AJAX en todo el site, esta irá en el directorio siguiente:
 
     YourTheme/theme-features/site-ajax-navigation/site-ajax-navigation.php
 
-Nótese como el directorio **site-ajax-navigation** y el archivo **site-ajax-navigation.php** comparten el mismo nombre, esto debe ser así en todos los directorios y nos ayuda a identificar que archivo es el index de la característica y por lo tanto qué archivo debemos cargar cuando carguemos la caracteristica (veremos esto mas adelante).
+Nótese como el directorio **site-ajax-navigation** y el archivo **site-ajax-navigation.php** comparten el mismo nombre, esto debe ser así en todos los directorios de cada feature y nos ayuda a identificar qué archivo es el index de la característica y por lo tanto qué archivo debemos llamar cuando carguemos la característica a través de Kohette WP Framework (veremos esto mas adelante).
 
 Hemos metido la feature "AJAX Navigation" en la carpeta theme-features porque es una característica muy general que afecta a todo el site/theme. Ahora imaginemos que hemos creado un sistema que permite añadir video covers a un post y al cual, en un alarde de originalidad, hemos llamado "Video Covers". Utilizando nuestro método, el archivo donde tendremos el código de esta feature irá en el siguiente directorio:
 
