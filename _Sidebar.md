@@ -3,6 +3,7 @@
 
 **Getting started**
 * [[Installation]]
+* [[Directories & Files Organization]]
 
 **Core concepts**
 * [[The ktt_var_name function]]
