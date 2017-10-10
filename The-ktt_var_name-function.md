@@ -18,7 +18,7 @@ Si la usas correctamente, esta función puede ahorrarte mucho tiempo y líneas d
 ### Personal recomendation.
 Es recomendable utilizar esta función para todas las variables que sean únicas de tu theme.
 
-Para tener una mejor claridad de cada variable y mas organización añadir siempre delante del nombre de la variable el objeto al cual va a ir vinculada:
+Para tener una mejor claridad de cada variable y mas organización, me gusta añadir siempre delante del nombre de la variable el objeto al cual va a ir vinculada:
 
     // add the field "mycustomvar" to a post
     add_post_meta($post_id, ktt_var_name('post_mycustomvar'), $meta_value);
@@ -31,3 +31,5 @@ Para tener una mejor claridad de cada variable y mas organización añadir siemp
     // add the filed "mycustomvar" to a term 
     add_term_meta ($term_id, ktt_var_name('post_mycustomvar'), $meta_value);
     // echo $term->term_mycustomvar
+
+De esta manera tenemos una visión mas clara del objetivo de la variable y evitamos confusiones con otras variables que compartan el mismo nombre en otros objetos.
