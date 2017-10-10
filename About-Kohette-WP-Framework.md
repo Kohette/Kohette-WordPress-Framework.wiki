@@ -1,5 +1,5 @@
 
-## About Kohette WDT
+## About Kohette WP Framework
 
 Kohette WordPress Dev Tools es una suite de herramientas (clases, funciones, hooks, etc) que intenta hacer más sencillo y rápido el desarrollo de themes para WordPress.
 
