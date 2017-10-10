@@ -1,5 +1,7 @@
 __This is a optional step and a personal preference. You can organize your files and directories inside your theme as you find most convenient for your project.__
 
+![](https://i.imgur.com/kumNfgb.png)
+
 A lo largo de los años he trabajado usando diferentes tipos de organización para los archivos de mis themes. Y, aunque aún a día de hoy sigo probando diferentes métodos, a continuación voy a tratar de explicar el que hasta ahora me parece mas organizado.
 
 La filosofía general de este método consiste básicamente en separar cada característica del proyecto en archivos php diferentes, nombrarlos de una manera descriptiva y agrupar estos archivos en directorios que a su vez esten organizados siguiendo un orden que permita mostrar de un vistazo que parte de la estructura del proyecto tocan.
