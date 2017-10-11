@@ -1,5 +1,6 @@
 **Intro**
 * [[About Kohette WP Framework]]
+* [[Framework Overview]]
 
 **Getting started**
 * [[Installation]]
